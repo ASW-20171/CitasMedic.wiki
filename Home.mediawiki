@@ -11,4 +11,6 @@ RNF
 *Backend JAVA and Python
 *Fronted Angular 1
 
+by Medina Rudy and Quispe Paul
+
  
