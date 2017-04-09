@@ -1,10 +1,7 @@
-Citas Medicas
+Sending Messages
 
 RF
-*CRUD pacientes
-*CRU Citas
-*Asignar recetas medicas por atención
-*Historial de Citas
+*El administrador necesita enviar mensajes particulares o en masivo a uno o varios teléfonos celulares.
 RNF
 *Seguridad
 *UX
